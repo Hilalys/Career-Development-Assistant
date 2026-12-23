@@ -4,15 +4,15 @@
 
 ## Watch the demo
 
-[![A 50-second walkthrough of Career Development Assistant: overview, career settings, weekly plan, skills, cover letters, lock-in, applications and settings](app/review/demo.gif)](https://hilalys.github.io/career-development-assistant/review/)
+[![A 50-second walkthrough of Career Development Assistant: overview, career settings, weekly plan, skills, cover letters, lock-in, applications and settings](app/review/demo.gif)](https://hilalys.github.io/Career-Development-Assistant/review/)
 
-The preview plays here without sound, with captions. [Watch it with voiceover](https://hilalys.github.io/career-development-assistant/review/) · [Transcript](app/review/demo.vtt) · [MP4](app/review/demo.mp4)
+The preview plays here without sound, with captions. [Watch it with voiceover](https://hilalys.github.io/Career-Development-Assistant/review/) · [Transcript](app/review/demo.vtt) · [MP4](app/review/demo.mp4)
 
 Career Development Assistant is a free, open-source browser app that turns a design career goal into a weekly plan. Pick your target role, from Product Designer and UX Researcher to Graphic, Brand or Motion Designer, and get a week-by-week plan of courses, portfolio projects and job-search tasks, plus resume, cover letter, portfolio and interview tools. No account is required.
 
 ## How to use this tool
 
-1. [Open Career Development Assistant](https://hilalys.github.io/career-development-assistant/) in your browser. No account, download, or coding is needed. If the app isn't available, you can watch the demo above.
+1. [Open Career Development Assistant](https://hilalys.github.io/Career-Development-Assistant/) in your browser. No account, download, or coding is needed. If the app isn't available, you can watch the demo above.
 2. **Start with one task.** Open **Weekly plan**, choose a task to see its steps, links, and time estimate, and check it off when you're done.
 3. **Make it yours (optional).** Open **Settings → About you**. Under **Your career**, choose your target role, career stage and aim. Under **Your plan**, set your weekly hours, what you already have, and your skill levels. Choose **Rebuild my plan** and pick a start date. Add your city in **Settings → Location** for local job alerts, events and communities.
 4. **Track your progress.** Open **Weekly review** to see what you completed. Use **Applications** to save roles and track next steps.
