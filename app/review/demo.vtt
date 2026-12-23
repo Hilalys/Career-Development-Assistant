@@ -1,41 +1,84 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:06.180
-This is Career Development Assistant.
-Each week, it shows you what to work on next.
+00:00:00.400 --> 00:00:05.010
+I built Career Development Assistant for my own job search
+and career development.
 
 2
-00:00:06.730 --> 00:00:14.260
-Tell it the role you're after, say UX researcher
-or motion designer, and the plan changes to fit.
+00:00:05.060 --> 00:00:09.590
+This version is adapted for GitHub, with my personal details
+taken out.
 
 3
-00:00:14.810 --> 00:00:19.330
-Open any task to see the steps
-and roughly how long it'll take.
+00:00:09.640 --> 00:00:16.629
+The overview shows where my week stands: tasks, hours,
+applications, and skill growth.
 
 4
-00:00:19.880 --> 00:00:24.310
-Check where each skill stands now,
-and how far you still have to go.
+00:00:17.179 --> 00:00:22.925
+The weekly plan splits every week into learning, building,
+practice, and applying.
 
 5
-00:00:24.860 --> 00:00:30.680
-Your resume and cover letters live here too,
-with notes on what recruiters actually read.
+00:00:22.975 --> 00:00:28.229
+Each task opens with its time estimate, its links, and the
+skills it builds.
 
 6
-00:00:31.230 --> 00:00:37.290
-Need a week just for your portfolio? Lock it in.
-Everything else moves back to make room.
+00:00:28.778 --> 00:00:32.183
+Skills track where I am against the targets for my role.
 
 7
-00:00:37.840 --> 00:00:42.040
-Log each application, so you always know
-what's waiting on you.
+00:00:32.233 --> 00:00:36.161
+Every four weeks, I re-rate them to see how far I've come.
 
 8
-00:00:42.590 --> 00:00:50.500
-It's free, and there's no account to make. In supported
-desktop Chrome, the AI runs on your own computer.
+00:00:36.711 --> 00:00:42.479
+Each skill also has its own page, with resources, practice,
+and a quick test.
+
+9
+00:00:43.029 --> 00:00:49.089
+Courses and resources follow the plan, so I know which book
+or video belongs to which week.
+
+10
+00:00:49.639 --> 00:00:56.800
+Resume Tailor reads a job posting, checks which keywords my
+resume already covers, and suggests edits.
+
+11
+00:00:57.350 --> 00:01:03.245
+Cover letters start from the posting and a few lines in my
+own words, so they don't sound generic.
+
+12
+00:01:03.795 --> 00:01:10.463
+The portfolio section collects research on what hiring
+managers look for, with a to-do list for my own site.
+
+13
+00:01:11.013 --> 00:01:17.404
+Interview prep covers company loops, design challenges, and
+a story bank for behavioral questions.
+
+14
+00:01:17.954 --> 00:01:23.873
+Every application keeps its contacts, dates, next step, and
+the resume I sent.
+
+15
+00:01:24.423 --> 00:01:30.186
+When I need a week just for my portfolio, I lock it in, and
+the rest of the plan moves back.
+
+16
+00:01:30.736 --> 00:01:35.767
+At the end of each week, the review shows what I finished
+and where my hours went.
+
+17
+00:01:36.317 --> 00:01:43.948
+And when my goals change, I pick a new role, stage, or aim,
+and the plan rebuilds around it.
