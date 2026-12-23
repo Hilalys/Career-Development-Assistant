@@ -4,9 +4,9 @@
 
 ## Watch the demo
 
-[![A walkthrough of Career Development Assistant: career settings, overview, weekly plan, skills, Resume Tailor, cover letters, portfolio, interview prep, applications, lock-in weeks and weekly review](app/review/demo.gif)](https://hilalys.github.io/Career-Development-Assistant/review/)
+https://github.com/user-attachments/assets/43e09cfd-cb7a-4727-87ff-f90b3e6026d2
 
-The preview plays here without sound, with captions. [Watch it with voiceover](https://hilalys.github.io/Career-Development-Assistant/review/) · [Transcript](app/review/demo.vtt) · [MP4](app/review/demo.mp4)
+Press play to watch it here, with voiceover and captions. [Transcript](app/review/demo.vtt) · [MP4](app/review/demo.mp4)
 
 Career Development Assistant is a free, open-source browser app that turns a design career goal into a weekly plan. Pick your target role, from Product Designer and UX Researcher to Graphic, Brand or Motion Designer, and get a week-by-week plan of courses, portfolio projects and job-search tasks, plus resume, cover letter, portfolio and interview tools. No account is required.
 
