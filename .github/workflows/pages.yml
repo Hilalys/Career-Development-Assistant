@@ -1,4 +1,4 @@
-name: Publish UX Job Plan
+name: Publish Career Development Assistant
 
 on:
   push:
@@ -23,10 +23,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Refresh public updates
-        run: python3 scripts/refresh_updates.py ux-job-plan/data/updates.json
+        run: python3 scripts/refresh_updates.py app/data/updates.json
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ux-job-plan
+          path: app
 
   deploy:
     needs: build
