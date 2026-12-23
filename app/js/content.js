@@ -122,7 +122,7 @@ export const CREDIT = {
   app: "Career Development Assistant",
   author: "Hilalys",
   github: "https://github.com/Hilalys",
-  repo: "https://github.com/Hilalys/career-development-assistant",
+  repo: "https://github.com/Hilalys/Career-Development-Assistant",
   license: "MIT",
   year: 2026
 };

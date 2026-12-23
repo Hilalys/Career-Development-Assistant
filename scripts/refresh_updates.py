@@ -39,7 +39,7 @@ def read_articles(xml, source):
 
 
 def fetch_articles(source, url):
-    request = Request(url, headers={"User-Agent": "CareerDevelopmentAssistant/1.0 (+https://github.com/Hilalys/career-development-assistant)"})
+    request = Request(url, headers={"User-Agent": "CareerDevelopmentAssistant/1.0 (+https://github.com/Hilalys/Career-Development-Assistant)"})
     with urlopen(request, timeout=15) as response:
         xml = response.read(MAX_BYTES + 1)
     if len(xml) > MAX_BYTES:
