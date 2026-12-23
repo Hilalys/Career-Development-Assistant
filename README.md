@@ -4,7 +4,7 @@
 
 ## Watch the demo
 
-[![A walkthrough of Career Development Assistant: overview, task details, skill ratings, Resume Tailor, cover letters, portfolio research, interview prep, applications, lock-in, weekly review and plan rebuild](app/review/demo.gif)](https://hilalys.github.io/Career-Development-Assistant/review/)
+[![A walkthrough of Career Development Assistant: career settings, overview, weekly plan, skills, Resume Tailor, cover letters, portfolio, interview prep, applications, lock-in weeks and weekly review](app/review/demo.gif)](https://hilalys.github.io/Career-Development-Assistant/review/)
 
 The preview plays here without sound, with captions. [Watch it with voiceover](https://hilalys.github.io/Career-Development-Assistant/review/) · [Transcript](app/review/demo.vtt) · [MP4](app/review/demo.mp4)
 
